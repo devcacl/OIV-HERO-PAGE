@@ -1,0 +1,8 @@
+# Render Blueprint: in the Render dashboard choose New > Blueprint and pick this repo.
+services:
+  # Plain HTML/CSS/JS, served as-is from the repository root
+  - type: web
+    name: oiv-hero-page
+    runtime: static
+    buildCommand: echo "No build step"
+    staticPublishPath: .

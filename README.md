@@ -43,6 +43,14 @@ Since this is a static Front-end project, no dependencies are required to be ins
 2. Navigate to the project directory.
 3. Open the `index.html` file in your web browser (or use an extension like *Live Server* in VSCode for auto-reloading).
 
+## 🚀 Deploy on Render
+
+The repo includes a `render.yaml` Blueprint that publishes the repository root as a free Render static site (`oiv-hero-page`). There is no build step and no environment variables.
+
+1. In Render, choose **New > Blueprint** and pick this repository (and the branch that contains `render.yaml`).
+2. Confirm the service; there are no variables to fill in.
+3. Open the `.onrender.com` URL Render assigns once the deploy finishes.
+
 ## 📄 License
 
 This project is licensed under the MIT License.
